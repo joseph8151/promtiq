@@ -1454,6 +1454,8 @@ textarea {
   background: var(--olive);
   color: var(--ivory);
   padding: 150px 0 90px;
+  position: relative;
+  overflow: hidden;
 }
 
 .services-intro .hero-title {
@@ -1556,6 +1558,54 @@ textarea {
   grid-template-columns: repeat(4, 1fr);
 }
 
+.differentiator-grid.is-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* ---------- Contact page: collaboration, checklist, FAQ ---------- */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  max-width: 720px;
+}
+
+.faq-item {
+  border-top: 1px solid var(--line);
+  padding: 28px 0;
+}
+
+.faq-item:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-q {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.faq-q .faq-mark {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  color: var(--khaki);
+  font-size: 19px;
+  flex: none;
+}
+
+.faq-a {
+  margin: 0;
+  padding-left: 31px;
+  color: var(--gray);
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 560px;
+}
+
 #compare .section-label {
   color: var(--pistachio);
 }
@@ -1643,6 +1693,8 @@ textarea {
 
 .insights-hero {
   padding: 150px 0 80px;
+  position: relative;
+  overflow: hidden;
 }
 
 .insight-filters {
@@ -1714,6 +1766,8 @@ textarea {
 
 .contact-hero {
   padding: 150px 0 0;
+  position: relative;
+  overflow: hidden;
 }
 
 .contact-direct {
@@ -1780,7 +1834,8 @@ textarea {
   }
 
   .differentiator-grid,
-  .differentiator-grid.is-4 {
+  .differentiator-grid.is-4,
+  .differentiator-grid.is-3 {
     grid-template-columns: repeat(2, 1fr);
     gap: 32px 24px;
   }
@@ -1922,7 +1977,8 @@ textarea {
   }
 
   .differentiator-grid,
-  .differentiator-grid.is-4 {
+  .differentiator-grid.is-4,
+  .differentiator-grid.is-3 {
     grid-template-columns: 1fr;
   }
 
