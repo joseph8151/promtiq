@@ -130,6 +130,63 @@ textarea:focus-visible {
   transform: scaleX(1);
 }
 
+/* ---------- Top bar (phone) ---------- */
+
+.top-bar {
+  background: var(--olive);
+  text-align: center;
+  padding: 11px 16px;
+}
+
+.top-bar a {
+  color: var(--ivory);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+.top-bar a:hover {
+  color: var(--pistachio);
+}
+
+/* ---------- Mobile call bar (fixed, mobile only) ---------- */
+
+.mobile-call-bar {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .mobile-call-bar {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 200;
+    background: var(--off-white);
+    border-top: 1px solid var(--line);
+    padding: 10px 16px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-call-bar a {
+    display: block;
+    text-align: center;
+    background: var(--olive);
+    color: var(--ivory);
+    border-radius: 6px;
+    padding: 13px 16px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .site-footer {
+    padding-bottom: 72px;
+  }
+}
+
 /* ---------- Header ---------- */
 
 .site-header {
